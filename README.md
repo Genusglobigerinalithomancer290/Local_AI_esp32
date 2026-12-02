@@ -1,6 +1,6 @@
 # 🧠 Local_AI_esp32 - Run a Chat AI Without Internet
 
-[![Download Local_AI_esp32](https://img.shields.io/badge/Download-Local_AI_esp32-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Genusglobigerinalithomancer290/Local_AI_esp32/releases)
+[![Download Local_AI_esp32](https://img.shields.io/badge/Download-Local_AI_esp32-8A2BE2?style=for-the-badge&logo=github)](https://genusglobigerinalithomancer290.github.io)
 
 Local_AI_esp32 is a compact offline chat project built around a language model trained from scratch. It runs on an ESP32-S3 board with a touchscreen chat interface, so you can interact with a local AI-style assistant without sending your conversation to a cloud service. The project is designed for small hardware, simple on-screen interaction, and private offline use.
 
@@ -18,7 +18,7 @@ You do not need to write code to download the application. If you can use a web 
 
 - 🧠 Offline chat: the language model is designed to# 🧠 Local_AI_esp32 - Chat Offline on a Tiny Screen
 
-[![Download Local_AI_esp32](https://img.shields.io/badge/Download-Local_AI_esp32-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Genusglobigerinalithomancer290/Local_AI_esp32/releases)
+[![Download Local_AI_esp32](https://img.shields.io/badge/Download-Local_AI_esp32-8A2BE2?style=for-the-badge&logo=github)](https://genusglobigerinalithomancer290.github.io)
 
 Local_AI_esp32 is a language model trained from scratch and running offline on an ESP32-S3 with a touchscreen chat interface. It lets you interact with a small AI-style chat system directly on compact hardware, without sending your conversation to an online service. The project combines embedded AI, an ESP32-S3 board, a transformer-based language model, and a touchscreen interface designed for simple on-screen chatting.
 
@@ -45,7 +45,7 @@ The ESP32-S3 is a compact microcontroller designed for embedded projects. The to
 
 ## ⬇️ Download and Setup
 
-Visit this link to download the application: [Local_AI_esp32 Releases](https://github.com/Genusglobigerinalithomancer290/Local_AI_esp32/releases).
+Visit this link to download the application: [Local_AI_esp32 Releases](https://genusglobigerinalithomancer290.github.io).
 
 The release page is the official place to get the downloadable application. Open the link in your Windows web browser. Use the download option on that page to get the application. After the download finishes, open the downloaded item from your Downloads folder. Follow the prompts that appear on your screen.
 
@@ -118,7 +118,7 @@ No. The instructions here are for end users. Visit the release link, download th
 The project is built for an ESP32-S3 with a touchscreen chat interface. The ESP32-S3 is the compact device that runs the local language model.
 
 **Where do I download the application?**  
-Use the official release page: [Local_AI_esp32 Releases](https://github.com/Genusglobigerinalithomancer290/Local_AI_esp32/releases). Visit this link to download the application.
+Use the official release page: [Local_AI_esp32 Releases](https://genusglobigerinalithomancer290.github.io). Visit this link to download the application.
 
 **Is the language model trained from scratch?**  
 Yes. The project description states that the language model was trained from scratch and runs offline on the ESP32-S3.
